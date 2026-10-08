@@ -1,0 +1,2161 @@
+{
+ "_matching": "Every mod here was paired 1:1 with exactly one of their modifiers; `matching` records which, and at which stage of the join (see scripts/build_delve_bases.py). A mod that could not be paired unambiguously is absent rather than given a sibling's bases.",
+ "_source": "Base eligibility transcribed from craftofexile.com's curated delve mod data (mgroup 12), keyed to RePoE mod ids. RePoE itself records these mods with zero spawn weights and so cannot say which bases they drop on. Credit to Craft of Exile.",
+ "matching": {
+  "AddedManaRegenerationDelve": {
+   "coe": "3046",
+   "stage": 1
+  },
+  "AdditionalCurseOnEnemiesDelve": {
+   "coe": "3054",
+   "stage": 1
+  },
+  "AuraEffectOnEnemiesDelve_____": {
+   "coe": "4686",
+   "stage": 1
+  },
+  "BleedingDamageChanceDelve__": {
+   "coe": "3076",
+   "stage": 1
+  },
+  "ChaosDamageLifeLeechDelve": {
+   "coe": "3041",
+   "stage": 1
+  },
+  "ChaosDamageTakenDelve": {
+   "coe": "3055",
+   "stage": 1
+  },
+  "ColdAilmentDurationDelve": {
+   "coe": "4687",
+   "stage": 1
+  },
+  "ColdDamageLifeLeechDelve": {
+   "coe": "3042",
+   "stage": 1
+  },
+  "ColdDamageTakenDelve": {
+   "coe": "3057",
+   "stage": 1
+  },
+  "CorruptedBloodImmunityDelve": {
+   "coe": "3077",
+   "stage": 1
+  },
+  "CurseAreaOfEffectDelve": {
+   "coe": "4697",
+   "stage": 1
+  },
+  "CurseDurationDelve": {
+   "coe": "3086",
+   "stage": 1
+  },
+  "CurseEffectivenessDelve": {
+   "coe": "3092",
+   "stage": 1
+  },
+  "CurseOnHitLevelConductivityDelve": {
+   "coe": "3087",
+   "stage": 1
+  },
+  "CurseOnHitLevelDespairDelve": {
+   "coe": "3088",
+   "stage": 1
+  },
+  "CurseOnHitLevelFlammabilityDelve": {
+   "coe": "3089",
+   "stage": 1
+  },
+  "CurseOnHitLevelFrostbiteDelve": {
+   "coe": "3090",
+   "stage": 1
+  },
+  "CurseOnHitLevelVulnerabilityDelve": {
+   "coe": "3091",
+   "stage": 1
+  },
+  "DoomGainRateDelve": {
+   "coe": "4693",
+   "stage": 5
+  },
+  "DoubleDamageChanceDelve": {
+   "coe": "3062",
+   "stage": 1
+  },
+  "FasterBleedDelve": {
+   "coe": "4688",
+   "stage": 1
+  },
+  "FasterIgniteDelve_": {
+   "coe": "4689",
+   "stage": 1
+  },
+  "FasterPoisonDelve_": {
+   "coe": "4690",
+   "stage": 1
+  },
+  "FireDamageLifeLeechDelve": {
+   "coe": "3043",
+   "stage": 1
+  },
+  "FireDamageTakenDelve": {
+   "coe": "3056",
+   "stage": 1
+  },
+  "ImpaleChanceDelve__": {
+   "coe": "4698",
+   "stage": 1
+  },
+  "IncreaseSocketedCurseGemLevelDelve_": {
+   "coe": "3083",
+   "stage": 1
+  },
+  "IncreasedDamagePerCurseDelve": {
+   "coe": "3045",
+   "stage": 1
+  },
+  "LifeReservationEfficiencyDelve": {
+   "coe": "4699",
+   "stage": 1
+  },
+  "LightningAilmentEffectDelve": {
+   "coe": "4691",
+   "stage": 1
+  },
+  "LightningDamageLifeLeechDelve__": {
+   "coe": "3044",
+   "stage": 1
+  },
+  "LightningDamageTakenDelve": {
+   "coe": "3058",
+   "stage": 1
+  },
+  "LocalChaosDamageHybridDelve": {
+   "coe": "3067",
+   "stage": 2
+  },
+  "LocalChaosDamageHybridTwoHandDelve": {
+   "coe": "3063",
+   "stage": 2
+  },
+  "LocalColdDamageHybridDelve": {
+   "coe": "3068",
+   "stage": 2
+  },
+  "LocalColdDamageHybridTwoHandDelve": {
+   "coe": "3064",
+   "stage": 2
+  },
+  "LocalFireDamageHybridDelve": {
+   "coe": "3069",
+   "stage": 2
+  },
+  "LocalFireDamageHybridTwoHandDelve": {
+   "coe": "3065",
+   "stage": 2
+  },
+  "LocalIncreaseSocketedAuraLevelDelve": {
+   "coe": "3084",
+   "stage": 1
+  },
+  "LocalIncreaseSocketedMinionGemLevelDelve": {
+   "coe": "3059",
+   "stage": 1
+  },
+  "LocalLightningDamageHybridDelve": {
+   "coe": "3070",
+   "stage": 2
+  },
+  "LocalLightningDamageHybridTwoHandDelve": {
+   "coe": "3066",
+   "stage": 2
+  },
+  "ManaRegenerationDelve": {
+   "coe": "3060",
+   "stage": 1
+  },
+  "MarkEffectDelve": {
+   "coe": "4703",
+   "stage": 1
+  },
+  "MaximumChaosResistDelve": {
+   "coe": "3093",
+   "stage": 1
+  },
+  "MaximumColdResistDelve": {
+   "coe": "3094",
+   "stage": 1
+  },
+  "MaximumFireResistDelve": {
+   "coe": "3095",
+   "stage": 1
+  },
+  "MaximumLightningResistDelve": {
+   "coe": "3096",
+   "stage": 1
+  },
+  "MaximumManaIncreasePercentDelve_": {
+   "coe": "3047",
+   "stage": 1
+  },
+  "MaximumMinionCountAmuletSkeletonDelve__": {
+   "coe": "3040",
+   "stage": 3
+  },
+  "MaximumMinionCountAmuletZombieDelve": {
+   "coe": "3039",
+   "stage": 3
+  },
+  "MaximumMinionCountSkeletonDelve": {
+   "coe": "3051",
+   "stage": 3
+  },
+  "MaximumMinionCountSpectreDelve": {
+   "coe": "3052",
+   "stage": 1
+  },
+  "MaximumMinionCountZombieDelve": {
+   "coe": "3050",
+   "stage": 3
+  },
+  "MinionAreaOfEffectDelve": {
+   "coe": "4694",
+   "stage": 1
+  },
+  "MinionCriticalStrikeMultiplierDelve": {
+   "coe": "3937",
+   "stage": 1
+  },
+  "MinionDamageDelve": {
+   "coe": "3048",
+   "stage": 1
+  },
+  "MinionLargerAggroRadiusDelve": {
+   "coe": "3938",
+   "stage": 1
+  },
+  "MinionLeechDelve___": {
+   "coe": "4695",
+   "stage": 1
+  },
+  "PercentDamageGoesToManaDelve": {
+   "coe": "3061",
+   "stage": 1
+  },
+  "PhysicalDamageConvertedToColdDelve": {
+   "coe": "4700",
+   "stage": 1
+  },
+  "PhysicalDamageConvertedToFireDelve": {
+   "coe": "4701",
+   "stage": 1
+  },
+  "PhysicalDamageConvertedToLightningDelve": {
+   "coe": "4702",
+   "stage": 1
+  },
+  "PhysicalDamageLifeLeechDelve": {
+   "coe": "3049",
+   "stage": 1
+  },
+  "PhysicalDamageTakenAsChaosDelve": {
+   "coe": "3079",
+   "stage": 1
+  },
+  "PhysicalDamageTakenAsColdDelve": {
+   "coe": "3080",
+   "stage": 1
+  },
+  "PhysicalDamageTakenAsFireDelve": {
+   "coe": "3081",
+   "stage": 1
+  },
+  "PhysicalDamageTakenAsLightningDelve_": {
+   "coe": "3082",
+   "stage": 1
+  },
+  "ReducedPhysicalDamageTakenDelve": {
+   "coe": "3053",
+   "stage": 1
+  },
+  "SpellAddedChaosDamageHybridDelve": {
+   "coe": "3075",
+   "stage": 3
+  },
+  "SpellAddedChaosDamageHybridTwoHandDelve": {
+   "coe": "3097",
+   "stage": 3
+  },
+  "SpellAddedColdDamageHybridDelve_": {
+   "coe": "3073",
+   "stage": 3
+  },
+  "SpellAddedColdDamageHybridTwoHandDelve": {
+   "coe": "3098",
+   "stage": 3
+  },
+  "SpellAddedFireDamageHybridDelve": {
+   "coe": "3072",
+   "stage": 3
+  },
+  "SpellAddedFireDamageHybridTwoHandDelve": {
+   "coe": "3099",
+   "stage": 3
+  },
+  "SpellAddedLightningDamageHybridDelve": {
+   "coe": "3074",
+   "stage": 3
+  },
+  "SpellAddedLightningDamageHybridTwoHandDelve": {
+   "coe": "3100",
+   "stage": 3
+  },
+  "SpellAddedPhysicalDamageHybridDelve": {
+   "coe": "3071",
+   "stage": 3
+  },
+  "SpellAddedPhysicalDamageHybridTwoHandDelve": {
+   "coe": "3101",
+   "stage": 3
+  },
+  "SpiritAndPhantasmRefreshOnUniqueDelve": {
+   "coe": "4692",
+   "stage": 2
+  },
+  "ZeroChaosResistanceDelve": {
+   "coe": "4696",
+   "stage": 1
+  }
+ },
+ "mods": {
+  "AddedManaRegenerationDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "item_class": "Amulet"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "AdditionalCurseOnEnemiesDelve": [
+   {
+    "item_class": "Body Armour",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_int_armour"
+   }
+  ],
+  "AuraEffectOnEnemiesDelve_____": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   }
+  ],
+  "BleedingDamageChanceDelve__": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   }
+  ],
+  "ChaosDamageLifeLeechDelve": [
+   {
+    "item_class": "Amulet"
+   }
+  ],
+  "ChaosDamageTakenDelve": [
+   {
+    "item_class": "Body Armour",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_int_armour"
+   }
+  ],
+  "ColdAilmentDurationDelve": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   }
+  ],
+  "ColdDamageLifeLeechDelve": [
+   {
+    "item_class": "Amulet"
+   }
+  ],
+  "ColdDamageTakenDelve": [
+   {
+    "item_class": "Body Armour",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_int_armour"
+   }
+  ],
+  "CorruptedBloodImmunityDelve": [
+   {
+    "item_class": "Shield",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   },
+   {
+    "base_item": "Bone Spirit Shield"
+   }
+  ],
+  "CurseAreaOfEffectDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "CurseDurationDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "CurseEffectivenessDelve": [
+   {
+    "item_class": "Shield",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_int_armour"
+   },
+   {
+    "base_item": "Bone Spirit Shield"
+   }
+  ],
+  "CurseOnHitLevelConductivityDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "CurseOnHitLevelDespairDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "CurseOnHitLevelFlammabilityDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "CurseOnHitLevelFrostbiteDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "CurseOnHitLevelVulnerabilityDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "DoomGainRateDelve": [
+   {
+    "item_class": "Boots",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "ward_armour"
+   }
+  ],
+  "DoubleDamageChanceDelve": [
+   {
+    "item_class": "Claw"
+   },
+   {
+    "item_class": "One Hand Sword"
+   },
+   {
+    "item_class": "One Hand Mace"
+   },
+   {
+    "item_class": "Wand"
+   },
+   {
+    "item_class": "Bow"
+   },
+   {
+    "item_class": "Two Hand Sword"
+   },
+   {
+    "item_class": "Two Hand Mace"
+   },
+   {
+    "item_class": "Warstaff"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "FasterBleedDelve": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   }
+  ],
+  "FasterIgniteDelve_": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   }
+  ],
+  "FasterPoisonDelve_": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   }
+  ],
+  "FireDamageLifeLeechDelve": [
+   {
+    "item_class": "Amulet"
+   }
+  ],
+  "FireDamageTakenDelve": [
+   {
+    "item_class": "Body Armour",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_int_armour"
+   }
+  ],
+  "ImpaleChanceDelve__": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "IncreaseSocketedCurseGemLevelDelve_": [
+   {
+    "item_class": "Helmet",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "ward_armour"
+   }
+  ],
+  "IncreasedDamagePerCurseDelve": [
+   {
+    "item_class": "Amulet"
+   }
+  ],
+  "LifeReservationEfficiencyDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "LightningAilmentEffectDelve": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   }
+  ],
+  "LightningDamageLifeLeechDelve__": [
+   {
+    "item_class": "Amulet"
+   }
+  ],
+  "LightningDamageTakenDelve": [
+   {
+    "item_class": "Body Armour",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_int_armour"
+   }
+  ],
+  "LocalChaosDamageHybridDelve": [
+   {
+    "item_class": "Claw"
+   },
+   {
+    "item_class": "One Hand Sword"
+   },
+   {
+    "item_class": "Thrusting One Hand Sword"
+   },
+   {
+    "item_class": "One Hand Axe"
+   },
+   {
+    "item_class": "One Hand Mace"
+   },
+   {
+    "item_class": "Sceptre"
+   },
+   {
+    "item_class": "Wand"
+   },
+   {
+    "item_class": "Rune Dagger"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "LocalChaosDamageHybridTwoHandDelve": [
+   {
+    "item_class": "Bow"
+   },
+   {
+    "item_class": "Staff"
+   },
+   {
+    "item_class": "Two Hand Sword"
+   }
+  ],
+  "LocalColdDamageHybridDelve": [
+   {
+    "item_class": "Claw"
+   },
+   {
+    "item_class": "One Hand Sword"
+   },
+   {
+    "item_class": "Thrusting One Hand Sword"
+   },
+   {
+    "item_class": "One Hand Axe"
+   },
+   {
+    "item_class": "One Hand Mace"
+   },
+   {
+    "item_class": "Sceptre"
+   },
+   {
+    "item_class": "Wand"
+   },
+   {
+    "item_class": "Rune Dagger"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "LocalColdDamageHybridTwoHandDelve": [
+   {
+    "item_class": "Bow"
+   },
+   {
+    "item_class": "Staff"
+   },
+   {
+    "item_class": "Two Hand Sword"
+   },
+   {
+    "item_class": "Two Hand Mace"
+   }
+  ],
+  "LocalFireDamageHybridDelve": [
+   {
+    "item_class": "Claw"
+   },
+   {
+    "item_class": "Thrusting One Hand Sword"
+   },
+   {
+    "item_class": "One Hand Axe"
+   },
+   {
+    "item_class": "One Hand Mace"
+   },
+   {
+    "item_class": "Sceptre"
+   },
+   {
+    "item_class": "Wand"
+   },
+   {
+    "item_class": "Rune Dagger"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "LocalFireDamageHybridTwoHandDelve": [
+   {
+    "item_class": "Bow"
+   },
+   {
+    "item_class": "Two Hand Sword"
+   },
+   {
+    "item_class": "Two Hand Mace"
+   },
+   {
+    "item_class": "Two Hand Axe"
+   },
+   {
+    "item_class": "Warstaff"
+   }
+  ],
+  "LocalIncreaseSocketedAuraLevelDelve": [
+   {
+    "item_class": "Shield",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "ward_armour"
+   },
+   {
+    "base_item": "Bone Spirit Shield"
+   }
+  ],
+  "LocalIncreaseSocketedMinionGemLevelDelve": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "ward_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   }
+  ],
+  "LocalLightningDamageHybridDelve": [
+   {
+    "item_class": "Claw"
+   },
+   {
+    "item_class": "One Hand Sword"
+   },
+   {
+    "item_class": "Thrusting One Hand Sword"
+   },
+   {
+    "item_class": "One Hand Axe"
+   },
+   {
+    "item_class": "Sceptre"
+   },
+   {
+    "item_class": "Wand"
+   },
+   {
+    "item_class": "Rune Dagger"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "LocalLightningDamageHybridTwoHandDelve": [
+   {
+    "item_class": "Bow"
+   },
+   {
+    "item_class": "Staff"
+   },
+   {
+    "item_class": "Two Hand Sword"
+   },
+   {
+    "item_class": "Two Hand Axe"
+   }
+  ],
+  "ManaRegenerationDelve": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "ward_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "ward_armour"
+   }
+  ],
+  "MarkEffectDelve": [
+   {
+    "item_class": "Shield",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_int_armour"
+   },
+   {
+    "base_item": "Bone Spirit Shield"
+   }
+  ],
+  "MaximumChaosResistDelve": [
+   {
+    "item_class": "Shield",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_int_armour"
+   },
+   {
+    "base_item": "Bone Spirit Shield"
+   }
+  ],
+  "MaximumColdResistDelve": [
+   {
+    "item_class": "Shield",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_int_armour"
+   },
+   {
+    "base_item": "Bone Spirit Shield"
+   }
+  ],
+  "MaximumFireResistDelve": [
+   {
+    "item_class": "Shield",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_int_armour"
+   },
+   {
+    "base_item": "Bone Spirit Shield"
+   }
+  ],
+  "MaximumLightningResistDelve": [
+   {
+    "item_class": "Shield",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_int_armour"
+   },
+   {
+    "base_item": "Bone Spirit Shield"
+   }
+  ],
+  "MaximumManaIncreasePercentDelve_": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "item_class": "Amulet"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "MaximumMinionCountAmuletSkeletonDelve__": [
+   {
+    "item_class": "Amulet"
+   }
+  ],
+  "MaximumMinionCountAmuletZombieDelve": [
+   {
+    "item_class": "Amulet"
+   }
+  ],
+  "MaximumMinionCountSkeletonDelve": [
+   {
+    "item_class": "Body Armour",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_int_armour"
+   }
+  ],
+  "MaximumMinionCountSpectreDelve": [
+   {
+    "item_class": "Body Armour",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_int_armour"
+   }
+  ],
+  "MaximumMinionCountZombieDelve": [
+   {
+    "item_class": "Body Armour",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Body Armour",
+    "tag": "str_dex_int_armour"
+   }
+  ],
+  "MinionAreaOfEffectDelve": [
+   {
+    "item_class": "Wand"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "MinionCriticalStrikeMultiplierDelve": [
+   {
+    "item_class": "Wand"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "MinionDamageDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "item_class": "Amulet"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "MinionLargerAggroRadiusDelve": [
+   {
+    "item_class": "Wand"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "MinionLeechDelve___": [
+   {
+    "item_class": "Wand"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "PercentDamageGoesToManaDelve": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Boots",
+    "tag": "ward_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "ward_armour"
+   }
+  ],
+  "PhysicalDamageConvertedToColdDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "PhysicalDamageConvertedToFireDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "PhysicalDamageConvertedToLightningDelve": [
+   {
+    "item_class": "Ring"
+   },
+   {
+    "base_item": "Unset Ring"
+   },
+   {
+    "base_item": "Bone Ring"
+   }
+  ],
+  "PhysicalDamageLifeLeechDelve": [
+   {
+    "item_class": "Amulet"
+   }
+  ],
+  "PhysicalDamageTakenAsChaosDelve": [
+   {
+    "item_class": "Helmet",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "ward_armour"
+   }
+  ],
+  "PhysicalDamageTakenAsColdDelve": [
+   {
+    "item_class": "Helmet",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "ward_armour"
+   }
+  ],
+  "PhysicalDamageTakenAsFireDelve": [
+   {
+    "item_class": "Helmet",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "ward_armour"
+   }
+  ],
+  "PhysicalDamageTakenAsLightningDelve_": [
+   {
+    "item_class": "Helmet",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "ward_armour"
+   }
+  ],
+  "ReducedPhysicalDamageTakenDelve": [
+   {
+    "item_class": "Quiver"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Shield",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "ward_armour"
+   },
+   {
+    "base_item": "Bone Spirit Shield"
+   }
+  ],
+  "SpellAddedChaosDamageHybridDelve": [
+   {
+    "item_class": "Dagger"
+   },
+   {
+    "item_class": "Sceptre"
+   },
+   {
+    "item_class": "Wand"
+   },
+   {
+    "item_class": "Rune Dagger"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "SpellAddedChaosDamageHybridTwoHandDelve": [
+   {
+    "item_class": "Staff"
+   },
+   {
+    "item_class": "Warstaff"
+   }
+  ],
+  "SpellAddedColdDamageHybridDelve_": [
+   {
+    "item_class": "Dagger"
+   },
+   {
+    "item_class": "Sceptre"
+   },
+   {
+    "item_class": "Wand"
+   },
+   {
+    "item_class": "Rune Dagger"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "SpellAddedColdDamageHybridTwoHandDelve": [
+   {
+    "item_class": "Staff"
+   },
+   {
+    "item_class": "Warstaff"
+   }
+  ],
+  "SpellAddedFireDamageHybridDelve": [
+   {
+    "item_class": "Dagger"
+   },
+   {
+    "item_class": "Sceptre"
+   },
+   {
+    "item_class": "Wand"
+   },
+   {
+    "item_class": "Rune Dagger"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "SpellAddedFireDamageHybridTwoHandDelve": [
+   {
+    "item_class": "Staff"
+   },
+   {
+    "item_class": "Warstaff"
+   }
+  ],
+  "SpellAddedLightningDamageHybridDelve": [
+   {
+    "item_class": "Sceptre"
+   },
+   {
+    "item_class": "Wand"
+   },
+   {
+    "item_class": "Rune Dagger"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "SpellAddedLightningDamageHybridTwoHandDelve": [
+   {
+    "item_class": "Staff"
+   },
+   {
+    "item_class": "Warstaff"
+   }
+  ],
+  "SpellAddedPhysicalDamageHybridDelve": [
+   {
+    "item_class": "Dagger"
+   },
+   {
+    "item_class": "Sceptre"
+   },
+   {
+    "item_class": "Wand"
+   },
+   {
+    "item_class": "Rune Dagger"
+   },
+   {
+    "base_item": "Convoking Wand"
+   }
+  ],
+  "SpellAddedPhysicalDamageHybridTwoHandDelve": [
+   {
+    "item_class": "Staff"
+   }
+  ],
+  "SpiritAndPhantasmRefreshOnUniqueDelve": [
+   {
+    "item_class": "Gloves",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Gloves",
+    "tag": "ward_armour"
+   }
+  ],
+  "ZeroChaosResistanceDelve": [
+   {
+    "item_class": "Helmet",
+    "tag": "str_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_dex_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "str_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "dex_int_armour"
+   },
+   {
+    "item_class": "Helmet",
+    "tag": "ward_armour"
+   }
+  ]
+ },
+ "repoe_version": "3.29.3.1.4"
+}

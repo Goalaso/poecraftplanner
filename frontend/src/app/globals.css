@@ -1,0 +1,61 @@
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html {
+  height: 100%;
+}
+
+html,
+body {
+  /* max-width alone already caps the box so nothing can force a
+     horizontal scrollbar -- deliberately NOT pairing this with
+     `overflow-x: hidden` (removed): per the CSS overflow spec, that
+     forces overflow-y's COMPUTED value to "auto" regardless of what's
+     written for it (an explicit `overflow-y: visible` does NOT prevent
+     this -- confirmed by inspecting the actual compiled CSS, which
+     still showed `overflow: hidden visible` computing to hidden/auto).
+     That made `body` its own nested scroll container instead of a pure
+     pass-through to the real viewport, which broke `position: sticky`
+     for anything inside it (found via a real "the sidebar doesn't
+     float when I scroll" report -- a first attempt that just added
+     `overflow-y: visible` explicitly did not fix it, for the reason
+     above). */
+  max-width: 100vw;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}

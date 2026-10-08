@@ -1,0 +1,19 @@
+data/repoe/
+data/currency/
+__pycache__/
+*.pyc
+.venv/
+data/leagues.json
+data/mod_pools.json
+
+# Node / Next.js build output. These were NOT ignored before, so a plain
+# `git add -A` would have committed the whole dependency tree.
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Local env + editor
+.env.local
+.env*.local
+.DS_Store
